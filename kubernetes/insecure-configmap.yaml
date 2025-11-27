@@ -1,0 +1,9 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: demo-config
+  namespace: demo-insecure
+data:
+  DB_PASSWORD: "SuperSecretInConfigMap"
+  API_KEY: "hardcoded-api-key"
+
